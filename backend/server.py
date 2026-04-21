@@ -52,6 +52,8 @@ try:
     import cv2
     from ai import pose_detector as pose_detector_module
     from ai.measurement_calculator import calculate_measurements
+import utils.transport
+import utils.session
     detect_landmarks = getattr(pose_detector_module, "detect_landmarks", None)
     detect_pose = getattr(pose_detector_module, "detect_pose", None)
 except Exception as exc:
