@@ -31,6 +31,8 @@ from pose_detector import PoseDetector
 from measurement_calculator import calculate_measurements as calculate_tailoring_measurements
 from body_reconstruction import BodyReconstructor
 
+import utils.transport
+import utils.session
 frame_buffer = []
 MAX_FRAMES = 10
 
